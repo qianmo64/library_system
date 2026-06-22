@@ -5,7 +5,7 @@ DB_PORT = 3306
 
 DB_USER = "root"
 
-DB_PASSWORD = "539252751"
+DB_PASSWORD = "123456"
 
 DB_NAME = "library_db"
 
